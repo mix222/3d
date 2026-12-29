@@ -1,7 +1,7 @@
 # Works with `docker compose up -d` and as a Portainer Stack (Web editor / Repository).
 services:
   solar-system:
-    image: ghcr.io/cha2017/3d:latest
+    image: ghcr.io/mix222/3d:latest
     build: .
     container_name: solar-system-3d
     restart: unless-stopped
